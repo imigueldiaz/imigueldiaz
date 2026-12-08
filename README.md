@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="imigueldiaz_banner.jpg" alt="Banner for Ignacio de Miguel Díaz (imigueldiaz)" width="100%">
-</p>
+<p align="center"> <img src="night_tree.jpg" alt="Night photograph: a lone tree with a twisted, pale trunk grows out of a split boulder on a dark hillside, under a starry sky. The Milky Way rises on the left, with a faint meteor streak at the top right." width="420"> <br> <sub>A tree that refused to give up on its rock. Sierra Norte de Madrid. Photo by me.</sub> </p>
 
 # Hi, I'm Iñaki
 
